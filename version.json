@@ -5,9 +5,9 @@
     "hash": "sha256-66DMhZz1pBUW/HTK/8/aVjDaOkTLiXQlAP0XJCRoX7I="
   },
   "beta": {
-    "version": "160.0.8195.19",
-    "position": "1758256",
-    "hash": "sha256-ZvTHrkr2JNkvOSGaSNn60Vp6kayNqjQ0vaWPJCOf4vw="
+    "version": "161.0.8219.4",
+    "position": "1772400",
+    "hash": "sha256-1AXqNAnE6nBOXUI64y1MW7fV8+VrmkhWD7d+fMZciWQ="
   },
   "dev": {
     "version": "161.0.8212.0",
@@ -15,12 +15,12 @@
     "hash": "sha256-knn/dKqeFaB8f9rrNc9pZYhUIFEZRgPig3CE97nUVJ8="
   },
   "canary": {
-    "version": "161.0.8219.8",
-    "position": "1772400",
-    "hash": "sha256-hijmKLpQkX+tn+Mjoo7QKyAjo3e9QomzdK00cEUaxdw="
+    "version": "162.0.8221.0",
+    "position": "1774531",
+    "hash": "sha256-5hjC+u+juBONZ5zq//kOMTIcxURq605i+5eOl1QymXc="
   },
   "snapshot": {
-    "position": "1774701",
-    "hash": "sha256-u3cdNvpnFRFZ4hx8p7S6eRk+MZvMXWloLO3WeCiKUXg="
+    "position": "1775312",
+    "hash": "sha256-/y+i/udw086XvXs+bRI/pCpRaDESwZbZRM+UfSM1IXI="
   }
 }
