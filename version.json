@@ -1,8 +1,8 @@
 {
   "stable": {
-    "version": "159.0.8154.58",
+    "version": "159.0.8154.107",
     "position": "1739869",
-    "hash": "sha256-WrnZPzqEorHZtfQO8FYaX2eiQsBzmIBUZU+Xui+pjpo="
+    "hash": "sha256-66DMhZz1pBUW/HTK/8/aVjDaOkTLiXQlAP0XJCRoX7I="
   },
   "beta": {
     "version": "160.0.8195.19",
@@ -15,12 +15,12 @@
     "hash": "sha256-knn/dKqeFaB8f9rrNc9pZYhUIFEZRgPig3CE97nUVJ8="
   },
   "canary": {
-    "version": "161.0.8218.0",
-    "position": "1771501",
-    "hash": "sha256-S2MEXfyQKnU0I2o1H+AgRMr4EuMj6Ok8rLpeulqdrzw="
+    "version": "161.0.8219.4",
+    "position": "1772400",
+    "hash": "sha256-Uo1sQUjkjbiYRaKpk6W4o9CGo9a7RlEICZOMYWGr0+0="
   },
   "snapshot": {
-    "position": "1772823",
-    "hash": "sha256-llQQWS2JJTD/U6nK5UcUaMxORmcwTu3ESEdnzn9QyWg="
+    "position": "1774183",
+    "hash": "sha256-dRvrhI0GZNPCP0Z60lWszJm4tmDciZaEIcuQDoxKIbc="
   }
 }
