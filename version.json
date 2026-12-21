@@ -15,12 +15,12 @@
     "hash": "sha256-15PrK9XV+jcZs6dJnDnSZ1RuTcdDraiJapHbM9J9N9g="
   },
   "canary": {
-    "version": "162.0.8229.0",
-    "position": "1778655",
-    "hash": "sha256-lkBm8kINFkUA7Ox/kN35u2zuTrSy7bguFXeNhrTRxQ4="
+    "version": "162.0.8230.0",
+    "position": "1778781",
+    "hash": "sha256-dAYFmsFQfL+0QXI2bpYNrWS8hGXcDL0jm4bKlmF/cd0="
   },
   "snapshot": {
-    "position": "1778789",
-    "hash": "sha256-ovVkvEmWuEJpDZHAuzW74WLyU92ZQDhfxoW4wVMk5wA="
+    "position": "1778952",
+    "hash": "sha256-wSYoubLQArjeVm51NF2hfM0yHgErX/PXIubiIOBFe/w="
   }
 }
